@@ -447,7 +447,7 @@ def render():
   <footer class="site-footer">
     Refreshes automatically on a schedule &mdash; see the
     <a href="https://github.com/joshuam0y/conservation-climate-jobs" target="_blank" rel="noopener">README</a>
-    for how this works and how to add more sources. Made by <a href="https://joshuamoy.com/" target="_blank" rel="noopener">Joshua Moy</a>.
+    for how this works and how to add more sources.
   </footer>
 {SCRIPT}
 </body></html>
